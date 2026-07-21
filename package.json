@@ -1,0 +1,28 @@
+{
+  "name": "ca65-syntax-coloring",
+  "displayName": "ca65 Syntax Coloring",
+  "description": "Syntax highlighting for ca65 assembly",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "ca65",
+        "aliases": ["ca65", "CA65"],
+        "extensions": [".asm", ".inc", ".s"]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "ca65",
+        "scopeName": "source.ca65",
+        "path": "./syntaxes/ca65.tmLanguage.json"
+      }
+    ]
+  }
+}
